@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bootstrap -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center">Expense Tracker App</h1>
+        <div><input id="editStatus" class="visually-hidden border-0"></div>
+        <!-- add Form -->
+        <form action="" id="expenseTracker" class="container d-flex flex-column justify-content-center aligne-items-center border mx-4">
+            <div class="my-3">
+                <label for="expenseName">Name :</label>
+                <input id="expenseName" type="text">
+            </div>
+            <div class="my-3">
+                <label for="expenseAmount">Amount :</label>
+                <input id="expenseAmount" type="number">
+            </div>
+            <div class="my-3">
+                <label for="">Catogory :</label>
+                <input id="expenseCatogory" type="text">
+            </div>
+            <div class="my-3">
+                <label for="expenseDate">Date :</label>
+                <input id="expenseDate" type="date">
+            </div>
+            <div class="my-3">
+                <button type="submit" class="px-4 py-2 bg-success rounded-3">Save</button>
+            </div>
+        </form>
+
+        <!-- filter -->
+         <div id="filterExpenseApp" class="d-flex flex-column justify-content-center aligne-items-center my-5">
+            <div><input id="filterCatogory" type="text" class="px-5"></div>
+            <div><button id="click" class="py-2 px-4 bg-warning">filter</button></div>
+         </div>
+        <!-- table -->
+
+        <table class="table table-hover">
+            <thead class="table-dark">
+                <th>ID</th>
+                <th>NAME</th>
+                <th>AMOUNT</th>
+                <th>CATOGORY</th>
+                <th>DATE</th>
+                <th>ACTION</th>
+            </thead>
+            <tbody id="result">
+                <tr>
+                    <td>1</td>
+                    <td>knife</td>
+                    <td>160</td>
+                    <td>stationary</td>
+                    <td>12/11/26</td>
+                    <td>
+                        <button class="px-4 py-1 bg-warning border-0">Edit</button>
+                        <button onclick="editExpense(index)" class="px-4 py-1 bg-success border-0">Save</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+<script src="./main.js"></script>
+</html>
